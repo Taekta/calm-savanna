@@ -1,0 +1,26 @@
+Calm Savanna, by Taekta. A free, non-commercial demo.
+
+Animals and trees from Sketchfab. Most were made smaller, repainted or re-animated for this scene.
+
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* "Elephant" by Rukh3D - https://sketchfab.com/3d-models/elephant-4ae161372d6a4219a87340339d1ffe03
+* "FlamingoHaunt" by Andy Mai - https://sketchfab.com/3d-models/flamingohaunt-7c18493e26df41b99cf4f5e350cc1d2b
+* "Hippopotamus" by planeta-elefante - https://sketchfab.com/3d-models/hippopotamus-c5c2aefc123241dfa5a77f8a3a345796
+* "hippo anim" by blam - https://sketchfab.com/3d-models/hippo-anim-8a60c1ee6f8a4f32a81d1eef8aacfd98
+* "Lion" by kenchoo - https://sketchfab.com/3d-models/lion-66be3258e2d64f32af2b73b2ecd47637
+* "Baby Lion" by kenchoo - https://sketchfab.com/3d-models/baby-lion-c9599625dc474262aab754d7b63841f5
+* "Rhino Rebuilt" by kenchoo - https://sketchfab.com/3d-models/rhino-rebuilt-5626816de2734e748f68cb0c00151d3b
+* "Rhino Animation Walk" by GremorySaiyan - https://sketchfab.com/3d-models/rhino-animation-walk-a915d9179fe6422b9d669a3a0d726b8e
+* "Zebra" by planeta-elefante - https://sketchfab.com/3d-models/zebra-6e444ccc5b7e4758bdd2eec88f6e1c2f
+* "African ostrich (Revised version)" by Андрей - https://sketchfab.com/3d-models/african-ostrich-revised-version-0999e676453e4562a7777cd006125738
+* "3DRT - Safari animals - Gazelle" by claudiaesauyronnie - https://sketchfab.com/claudiaesauyronnie
+* Leopard by opiats - https://sketchfab.com/opiats
+* "AcaciaTree" by Alexis Ramos - https://sketchfab.com/3d-models/acaciatree-a5f1cf12dd08415e9fa20060ce4ad3aa
+
+CC-BY-NC-4.0, non-commercial use only (http://creativecommons.org/licenses/by-nc/4.0/)
+* "Giraffe+motions" by Kapi777 - https://sketchfab.com/3d-models/giraffemotions-20a57636ec0c44c996e7f36313792cea
+* "ALLIGATOR - Realistic 3D Model (DEMO FREE)" by WildMesh 3D - https://sketchfab.com/3d-models/alligator-realistic-3d-model-demo-free-80af5463728149baba78b12f70f6ff5c
+
+Grass and code (MIT): Zephyr by rether (https://github.com/RetherSzu/zephyr), Cortiz grass,
+three-stylized (https://github.com/Steve245270533/three-stylized), three.js (https://github.com/mrdoob/three.js).
+Licence texts are in the LICENSES folder and inside the files themselves.
